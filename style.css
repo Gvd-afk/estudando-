@@ -1,0 +1,245 @@
+
+                    body{background-image: url(https://marketplace.canva.com/EAFdAIFNaoA/1/0/1600w/canva-fundo-de-tela-computador-motivacional-laranja-6aYgmrlbO78.jpg);                
+                        background-size: 100% 100%; 
+                        background-repeat: no-repeat;
+                      background-attachment: fixed;
+        /* The background-position property is used to specify the position of the background image. */
+                      /*or we can use the shorthand When using the shorthand property the order of the property values is:
+
+        background-color
+          background-image
+        background-repeat
+         background-attachment
+        background-position
+
+
+            body {
+         background: #ffffff url("img_tree.png") no-repeat right top;
+    }
+
+*/
+                        
+            
+                    }       
+           
+           .magin{margin-left: 300px;
+                margin-top: 40px;
+                border-radius: 16%;
+                padding: 30px;
+            }
+
+            .TEA{background-image:url(https://static.vecteezy.com/ti/vetor-gratis/p1/4604330-fundo-cor-bege-feito-a-mao-feito-a-mao-vetor.jpg);
+                text-align:end;
+                font-size: larger;
+            }
+            .Mi{text-align: center;
+                
+                border-radius: 25px;
+                margin-left: 320px;
+                margin-right: 420px;
+                background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZlA_xQhGjIshtUPc3DYs3veY8iLBj-Ki8aw&s);
+                font-family: 'Pacifico',cursive;
+                
+            }
+
+            .buttuon:hover {color: rgb(236, 236, 236);
+                            background-color: rgb(195, 75, 75);
+                            opacity: 0.5;
+            }
+            .buttuon:visited {color: rgb(236, 236, 236);
+                            background-color:   rgb(222, 4, 4) ;
+            }
+            .buttuon:active{color: azure;
+                           background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJdJoaJjiuTlxCaaSI3J2KMUtUXbk6Nxfi71zVrOaD8zzKbfss1Ft3f4DKnvFUlHLJAiQ&usqp=CAU);
+            }
+            .buttuon{background-color: rgb(218, 90, 90);
+                    color: aliceblue;
+                    margin: 10%;
+                    padding: 3%;
+                    border: 2px;
+                    margin-left: 35%;
+
+            }
+            /*Este arqui para o design em CSS do Projeto*/
+
+            /*background-position property is used to specify the position of the background image.*/
+
+
+            /*The border-style property specifies what kind of border to display.
+
+    The following values are allowed:
+
+dotted - Defines a dotted border
+dashed - Defines a dashed border
+solid - Defines a solid border
+double - Defines a double border
+groove - Defines a 3D grooved border. The effect depends on the border-color value
+ridge - Defines a 3D ridged border. The effect depends on the border-color value
+inset - Defines a 3D inset border. The effect depends on the border-color value
+outset - Defines a 3D outset border. The effect depends on the border-color value
+none - Defines no border
+hidden - Defines a hidden border
+The border-style property can have from one to four values (for the top border, right border, bottom border, and the left border).
+
+    p.dotted {border-style: dotted;}
+p.dashed {border-style: dashed;}
+p.solid {border-style: solid;}
+p.double {border-style: double;}
+p.groove {border-style: groove;}
+p.ridge {border-style: ridge;}
+p.inset {border-style: inset;}
+p.outset {border-style: outset;}
+p.none {border-style: none;}
+p.hidden {border-style: hidden;}
+p.mix {border-style: dotted dashed solid double;}   
+    
+p.three {
+  border-style: solid;
+  border-width: 25px 10px 4px 35px; 25px top, ==> 10px right, 4px bottom and 35px left
+    
+  
+        pre-defined values: thin, medium, or thick
+
+        p.one {
+  border-style: solid;
+  border-color: red green blue yellow; ==>  red top, green right, blue bottom and yellow left 
+
+            border-style: dotted solid double;
+top border is dotted
+right and left borders are solid
+bottom border is double
+
+                border-style: dotted solid;
+        top and bottom borders are dotted
+        right and left borders are solid
+
+            p {
+  border-top-style: dotted;
+  border-right-style: solid;
+  border-bottom-style: dotted;
+  border-left-style: solid;
+}
+
+                 Four values 
+p {
+  border-style: dotted solid double dashed;
+}
+
+*/
+
+                /* margin: 25px 50px 75px 100px;
+            top margin is 25px
+            right margin is 50px
+            bottom margin is 75px
+            left margin is 100px
+
+                auto - the browser calculates the margin...
+                length - specifies a padding in px, pt, cm, etc.}
+         % - specifies a padding in % of the width of the containing element}               ==>             padding
+        inherit - specifies that the padding should be inherited from the parent element}
+
+            auto Value - the margin property to auto to horizontally center the element
+            inherit Value - lets the left margin
+
+    */
+                /* 
+                
+                Padding and Element Width
+The CSS width property specifies the width of the element's content area. The content area 
+is the portion inside the padding, border, and margin of an element (the box model).
+                
+                box-sizing: border-box;
+
+                div.ex2 {
+  width: 55px;
+  padding: 25px;
+  background-color: lightblue;
+  
+  
+            max-width
+
+            div {
+  height: 50px;
+  width: 100%;    <-----
+  border: 1px solid #4CAF50;
+}
+  
+  
+  */
+
+
+                    .bordem{
+                            border-left: 6px solid rgb(110,226,80);
+                            padding-left: 8px;
+                            background-color: rgb(147, 193, 135);
+                       }
+
+                       .port{ background-color: aquamarine;
+                                border: 1px solid;
+                                padding: 25px;
+                                width: 100px;
+                                margin: auto;
+                                box-sizing: border-box;
+
+
+                       }
+
+                       .tarhub{border: 2px solid rgb(78, 75, 75);
+                              outline: 3px solid grey;
+                          outline-style: outset;     
+                              background-color: rgb(255, 255, 255);
+                                                        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+                              text-align: center;
+                          /*outline-offset: 15px;*/
+                       }
+                       .tarhub:hover {background-color: rgb(69, 202, 78);
+
+                       }
+
+/*<table style="width: 100%;">
+<colgroup>
+  <col span="2" style="background-color: #D6EEEE">
+              style="visibility: collapse"
+
+  </colgroup> 
+ */
+
+
+
+                          ul{text-align: center;  
+            list-style-type:none;
+        }
+        li{float: left;
+            padding: 20px;
+            margin: 0px;
+            background-color: cornflowerblue;
+            width: 15%;
+            color: azure;
+        }
+        li:hover {background-color: blue;
+            
+
+        }
+
+
+
+            .scanfer{background-color: black;
+                    color: azure;
+
+            }
+            .rin{text-align: center;
+                
+            }   
+
+            .phoner{ text-decoration: none;
+                    text-align: center;
+                    width: auto;
+                    height: auto;
+                    padding: 25px;
+
+                    
+
+            }
+            
+            

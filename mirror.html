@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <!-- <base href="https://www.w3schools.com/" target="_blank"> -->
+         <title> Projeto Progamador Full stack </title>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <meta name="keywords" content="javascript,css,html">
+        <meta name="description" content="Progamação" >
+        <meta name="author" content="Daniel Sena Santos">
+        <meta http-equiv="refresh"  content="30">
+        <style>
+            
+            table{border: 1px solid ;
+                    border-radius: 15px
+                    
+                    
+                }
+                    
+            
+            th{background-color: cadetblue;
+               border: 1px solid;   
+               border-radius: 10px;
+            }
+            td{background-color: aliceblue;
+                border: 1px solid;
+                border-radius: 10px;
+            }
+            td:hover {background-color: darkgray;
+
+            }
+
+                /*table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) or (odd) {
+  background-color: #D6EEEE;
+}*/
+
+        </style>
+        <!--FONT EFFECT-->
+         <link  rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide|Sofia|Trirong&effect=fire|neon|outline|emboss|shadow-multiple">
+        <style>
+table{background-color: rgb(83, 118, 222);
+    
+
+}
+        </style>
+
+         <link rel="icon" type=" image/x-icon" href="https://cdn-icons-png.flaticon.com/512/4042/4042356.png">
+    <!--os arquivos dos icons são salvos como .ico no final...-->
+        </head>
+    <body id="hole" style="font-size: 100%;">
+ <h1 class="Mi" title="Assuntos sobre = elementos,atributos e alguns comandos.">Etapas Iniciais</h1>
+
+     <p class="TEA" title="tutoria element and attribute"> <strong> element is <i>tag</i> <mark>'element'</mark> <i>tag</i> ex: <ins> h1 titulo /h1</ins> elemento é tudo que começa e termina com tag
+      attribute is tag 'element'. atribut' tag ex: a href: link  por ex :gelo.jpg
+            <abbr title="tags vazias" >TVE  </abbr>exemples: br<sub> e <q>hr</q>.</sub> (não tem tag de fechamento) </strong>
+            comand. small - /small, em - /em,pre - /pre, del - /del, <sup>os que eu não usei neste...</sup> 
+        </p>
+
+        <hr>
+
+        <p style="color: aliceblue; text-align: center; background-color: #200ff2; border: 2px; font-size: 220%;"><a href="#link1">Pular para partes de links</a></p>
+        
+        <!-- Daqui para cima tudo sobre os temas Comments até o HOME -->
+        
+        <p><a href="#cor2">Colors</a></p> 
+
+        <!-- Links BOOK
+         You can also add a link to a bookmark on another page:
+
+<a href="html_demo.html#C4">Jump to Chapter 4</a> chamar de outro aquivo -->
+
+        
+        <img class="magin" src="https://www.petz.com.br/blog/wp-content/uploads/2020/01/curiosidades-sobre-borboletas.jpg" height="300px" width="500px"  alt="Borboleta">
+        
+        <link rel="stylesheet" href="style.css">
+
+                <h4 class="addre" style="color: black; border: 5px solid rgb(42, 39, 229); text-align: center;background-image: url(https://wallpapers.com/images/featured/plano-de-fundo-do-discord-2yf3soo8o238y21k.jpg);font-family: verdana;">ADDRESS</h4>
+
+                <hr>
+
+                <address>São paulo
+                Saúde
+                204
+                </address>
+
+                <p>Comand. Quotations, BDO, cite.</p>
+
+                <!-- Resumo relembrei algum comandos do HOME Até o Colors e usei os que considero mais importantes nos codigos e os que não deixei anotados mesmo...PO   -->
+
+            
+                selectores: class - .name or p.name ;resumo elemento.nome{} funciona para variaos elementos, id - #name esse também, universal selectors (*), group h1,h2,p.{} na mesma linha,   
+            
+                <!--Dar uma beleza nos paragrafos(as Anotações) só para praticar.-->
+
+                <!--<h1 style="background-color:rgb(255, 99, 71);">rgb(255, 99, 71)</h1>
+<h1 style="background-color:#ff6347;">#ff6347</h1>
+<h1 style="background-color:hsl(9, 100%, 64%);">hsl(9, 100%, 64%)</h1>
+
+<p>Same as color name "Tomato", but 50% transparent:</p>
+<h1 style="background-color:rgba(255, 99, 71, 0.5);">rgba(255, 99, 71, 0.5)</h1>
+<h1 style="background-color:hsla(9, 100%, 64%, 0.5);">hsla(9, 100%, 64%, 0.5)</h1>
+
+<p>In addition to the predefined color names, colors can be specified using RGB, HEX, HSL, or even transparent colors using RGBA or HSLA color values.</p>-->
+        <h1 id="cor2">Corlors</h1>          
+<p style="color: rgb(220, 90, 20);" >Test Color RGBA</p>
+            <p style="color: rgb(100,55,11,0.5);">Another</p>
+            <p style="color: rgb(11,255,01,0.9);">view Again</p> <!-- Each parameter (red, green, and blue) defines the intensity of the color between 0 and 255. -->
+
+            <h1 style="color: #ff0000;">Test the HEX Color</h1>
+            <h1 style="color: #200ff2;">Test the HEX Color</h1>
+            <h1 style="color: #ffcc00;">Another HEX</h1> <!-- Where rr (red), gg (green) and bb (blue) are hexadecimal values between 00 and ff (same as decimal 0-255). -->
+            <p style=" color: #3f0;">HEX color</p>  <!-- color HEX with 3 tag-->
+
+            <p  style="color: hsl(70,56%,30%);"> test HSL Color</p>
+            <p style="color: hsl(254,64%,100%);" >Test another</p>
+            <p style="color: hsl(300,100%,14%,0.5);">Again Hsl</p> <!--0 a 360 0 is red, 120 is green, and 240 is blue. -->
+        <h1 id="link1">Links</h1>
+           <a class="lin" href="https://www.youtube.com/watch?v=YAmLMohrus4&list=PL5QfTGIa8l6bZ1bB5MQoLFvuR5COOhz7y&index=6">Click on this Test Bottom</a> 
+
+
+           <!-- The target attribute can have one of the following values:
+
+_self - Default. Opens the document in the same window/tab as it was clicked
+_blank - Opens the document in a new window or tab
+_parent - Opens the document in the parent frame
+_top - Opens the document in the full body of the window ...
+Both examples above are using an absolute URL (a full web address) in the href attribute.
+A local link (a link to a page within the same website) is specified with a relative URL (without the "https://www" part): -->
+
+        <a href="https://www.crunchyroll.com/pt-br">
+
+            <img src="https://www.petz.com.br/blog/wp-content/uploads/2020/01/curiosidades-sobre-borboletas.jpg">
+           </a>
+        <address>Email
+            <a href="mailto:danizao5833@gmail.com"> Send gmail</a>
+
+        </address>
+        
+        <a href="https://www.w3schools.com/html/html_links_colors.asp" title="Web W3SCHOOL" target="_blank">
+            <button class="buttuon">Open W3SCHOOL HERE</button>
+        </a>
+
+
+        <p id="null">Write in JavaScript Now!</p>
+
+        <button type="button" onclick="change()">Trocar</button> <!-- achei muito foda -->
+
+
+
+            <script src="funcitions and Scripts.js"></script>
+
+
+
+<hr>
+
+<p id="demo">JavaScript</p>
+<button type="button" onclick="inserir()" > JavaChangeThis</button>
+
+<hr>
+<button type="button" onclick="espy()">click</button>
+
+<img id="butterfly" src="https://png.pngtree.com/png-clipart/20210811/ourmid/pngtree-butterfly-watercolor-blooming-pink-butterfly-png-image_3792318.jpg">
+
+    <button type="button" onclick="chk()"> cliki1</button>
+
+    <button type="button" onclick="nrl()">Normal</button>
+<hr>
+    <button type="button" onclick="cize()">Aumentar</button>
+
+<p id="Size" style="font-size: 20px;">Test Font Size com o JavaScript</p>
+
+<button type="button" onclick="dir()">diminuir</button>
+
+<button type="button" onclick="nom()">Normal</button>
+<hr>
+<button type="button" onclick="hide()">esconder</button>
+    <h3 id="view">Display with JavaScript</h3>
+
+        <button type="button" onclick="show()">Mostrar</button>
+
+<hr>
+
+       <script>
+        document.write (5+5);   
+       </script>
+<!--Using document.write() after an HTML document is loaded, will delete all existing HTML:-->
+
+ <!-- <script>
+    window.alert (8+9);
+</script>
+-->
+<script>
+    console.log(5+2);
+</script>
+
+<hr>
+        <button type="button" onclick="window.print()">Print this Page</button>
+
+<hr>
+        <P><img src="https://lh3.googleusercontent.com/EbXw8rOdYxOGdXEFjgNP8lh-YAuUxwhOAe2jhrz3sgqvPeMac6a6tHvT35V6YMbyNvkZL4R_a2hcYBrtfUhLvhf-N2X3OB9cvH4uMw=w1064-v0" style="float: left; width: 30px;height: 40px; margin-right:10px ;"> paragraph with a floating image. A paragraph with a floating image. A paragraph with a floating image.</P>
+
+        <button type="button" onclick="PáginaEscura()" >Dark mode</button> <!-- não funcionou deixar para fazer depois -->
+
+        <h3 style="text-decoration: underline;color: #fc2;">não há como usar maps, Porque não tem como saber as <strong> coordenadas</strong> exatas</h3>
+
+    <!--The HTML <map> tag defines an image map. An image map is an image with clickable areas. The areas are defined with one or more <area> tags.
+        
+        <img src="workplace.jpg" alt="Workplace" usemap="#workmap">
+
+<map name="workmap">
+  <area shape="rect" coords="34,44,270,350" alt="Computer" href="computer.htm">
+  <area shape="rect" coords="290,172,333,250" alt="Phone" href="phone.htm">
+  <area shape="circle" coords="337,300,44" alt="Coffee" href="coffee.htm">
+</map>
+
+Shape
+You must define the shape of the clickable area, and you can choose one of these values:
+
+rect - defines a rectangular region
+circle - defines a circular region
+poly - defines a polygonal region
+default - defines the entire region
+You must also define some coordinates to be able to place the clickable area onto the image. -->
+
+<picture>
+    <source media="(min-width:600px)" srcset="https://marketplace.canva.com/EAF-MZFsLqw/1/0/1600w/canva-fundo-de-tela-de-computador-motivacional-simples-preto-e-ouro-4h1Zv5Jeojw.jpg">
+    <source media="(min-width:400px)" srcset="https://marketplace.canva.com/EAE3_ZEGSGo/1/0/1600w/canva-papel-de-parede-m%C3%ADstico-noite-estrelada-wallpaper-TXjKag9S_yQ.jpg " >
+    <img src="https://static.vecteezy.com/ti/vetor-gratis/p1/4604330-fundo-cor-bege-feito-a-mao-feito-a-mao-vetor.jpg" style="width:auto ;">
+</picture>
+
+<hr>
+ <p class="bordem"> Border propriedades test</p>
+            <p class="port">element port</p>
+
+    <p id="intext"></p>
+<script src="funcitions and Scripts.js"></script>
+
+<h1 id="hni"></h1>
+<script src="funcitions and Scripts.js"></script> <!-- não entendi mais pode usar o mesmo arquivo para chamar a "função" -->
+
+<p id="calcule"></p>
+<script>
+    let a, b, c;
+      a = 15;
+      b = 20;
+      c = a + b;
+
+      document.getElementById('calcule').innerHTML = c
+</script>
+
+
+            
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+
+    <button type="button" onclick="myFunction()">incert</button>
+
+        <p id="genero"></p>
+<script src="simples javascript test.js"></script>
+                 
+
+            <p id="idade"></p>
+            <script src="document.getElementById('idade').js"></script>
+    
+    
+    
+    <p id="script"></p>
+    <script src="once.js"></script>
+    
+    
+    <p id="car"></p>
+    <p id="dem"></p>
+    <P id="gov"></P>
+        <p id="man"></p>
+    <script src="test.js"></script>
+    
+    
+        
+        
+    <table style="width: 100%;">
+        <caption style="text-decoration: underline;background-color: #200ff2;border-radius: 15px;color: azure;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; padding-right: 300px; "><img src="toppng.com-icone-homem-man-icon-477x508.png" style="float: left; padding-left:325px; ;" width="20px" height="20px"> <strong> Table of upgrade skill </strong><img src=""> </caption>
+        
+        <colgroup>
+        <col span="3">
+        <col span="2" style="visibility: collapse;">
+        </colgroup>
+        
+        <tr>
+            <th colspan="2">Positivos</th>
+            <th>Negativos</th>
+            <th>Indiferente</th>
+
+        </tr>
+        <tr>
+            <td>é algo que <mark>gosto</mark> </td>
+            <td>é dificil e não tem como saber se <mark>vai das certo</mark></td>
+            <td>boa parte das pessoas optam por está <mark> profissão</mark></td>
+        </tr>
+        <tr>
+            <td>max screen</td>
+            <td> colspan </td>
+            <td>total of scritp power</td>
+        </tr>
+
+    </table>
+    
+    
+    
+    <table>
+    <tr>
+        <th rowspan="2">Núemors</th>
+        <th>makes</th>
+        <th>tags</th>
+        </tr>
+        <tr >
+            <td>11256547</td>
+            <td>lovic laloha</td>
+            <td>ADM TAG#</td>
+        </tr>
+    </table>
+    
+    
+    
+    
+    <p class="tarhub">The man's in all words!</p>
+    <p id="Chuk">GiGa</p>
+    <button type="button" onclick="document.getElementById('Chuk').style.fontSize ='50px' ">tall</button>
+    
+            <ul style="list-style-type: circle;">
+                <li>Scripts</li>
+                <li>animation</li>
+                <li>function</li>
+            </ul>
+            <ol start="20" type="I">
+                <li>interaction</li>
+                <li>modules</li>
+                <li>servers</li>
+            </ol>
+
+            <dl style="text-align: center;">
+                <dt>Mastery of full stack</dt>
+                <dd>  -lern about progm</dd>
+                <dt>html,javascript,css</dt>
+                 <dd>-lern all about this</dd>
+            </dl>
+
+<ul class="barra">
+    <a href=""> <li id="Home">Home</li> </a>
+   <a href="https://animevanguards.fandom.com/wiki/Tier_List" target="_blank"> <li id="Conteúdo">Conteúdo</li> </a>
+ <a href="vang.mkv"> <li id="3">Vídeo</li> </a>
+  <a href="" target="_blank">  <li id="4">Loja</li> </a>
+   <a href="https://www.youtube.com/@conmover7369" target="_blank"> <li id="5" >Mídia</li>   </a>
+</ul>
+
+<hr>
+
+       <p><br>nex text of that paragrafy of student of program <span style="background-color: #200ff2;color: azure;border: 1px solid;outline: gray;">scripts  </span></p>
+<div style="background-color: aquamarine;color: #ff0000;">
+    <h2>Time line description images forget</h2>
+<pre>
+    Kingdom, with a metropolitan area of over 13 million inhabitants.
+
+Standing on the River Thames, London has been a major settlement for two millennia, its history going back to its founding by the Romans, who named it Londinium.
+</pre>
+</div>
+
+<div class="jaw" >
+    
+    <div class="jaw">breaking bad</div>
+
+    <div class="jaw">shadow essense multiple</div>
+
+    <div class="jaw">dive </div>
+
+</div class="jaw">
+
+        <style>
+            div.jaw{width: 30%;
+             display: inline;
+             padding: 30px;
+             background-color: #500108;
+            color: aliceblue;
+            
+            }
+
+            /*andu se too  display: flex and
+             display: grid;
+            grid-template-columns:33% 33% 33%*/
+        </style>
+
+
+            <h1 class="scanfer rin">main acess to Home</h1>
+        <p class="scanfer">for acessgo to the home need you profeli</p>
+        <p class="scanfer">exaple number adress </p>
+        <p class="scanfer ">And wife sister and more</p>
+    
+            <hr>
+            <h2 class="dredem">Mandem pontocom</h2>
+        <button type="button" onclick="hiddr()">hide</button>
+        <script>
+            function hiddr(){
+            document.getElementsByClassName("dredem").style.display ='none'
+            }
+        </script>
+
+        <a href="hiyper.html" target="_blank"><h1 style="background-color: rgb(148, 101, 30);padding: auto;color: cadetblue;text-align: center;">Other site work</h1></a>
+
+        <iframe src="https://open.spotify.com/intl-pt/#_gl=1*1lx4utp*_gcl_au*MTk2MjUyMjI1OC4xNzQ3MDA1OTIw" name="jump"></iframe>
+        <p><a href="https://www.youtube.com/watch?v=ISTV-JXxLdg" target="jump">view</a></p>
+
+
+
+                <p style="text-align-last: center;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam semper diam at erat pulvinar, at pulvinar felis blandit. Vestibulum volutpat tellus diam, consequat gravida libero rhoncus ut.
+
+</p>
+                <hr>
+                <p>self An <img class="tum" src="basico.ico.jfif" width="20" height="20">  image with a text-top alignment.
+
+</p>
+
+                    <style>
+                        .tum{vertical-align: baseline;
+
+                        }
+                       .ows{text-align-last: right;
+                       }
+                             </style>
+
+                    <p class="ows">This is the default text direction</p>
+
+                       <p class="EAF-MZFsLqw">comes ti the hell ndesr check</p>
+
+                             <style>
+                                .EAF-MZFsLqw{direction: rtl;
+                                                unicode-bidi: bidi-override;
+
+                                }
+                             </style>
+
+
+                                <p style="text-decoration: overline underline;
+                                         text-decoration-color:purple ;
+                                         text-decoration-style: wavy ;
+                                         text-decoration-thickness: 5px ; 
+                                  "> Text decoration</p>
+
+                                <p style="text-transform: capitalize;"
+                                >This text is transformed to capitalize.</p>
+
+                                <p style="text-indent: 35px;
+                                        letter-spacing: 2px;
+                                        line-height: 30px;
+                                
+                                "
+                                >In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind ever since. 'Whenever you feel like criticizing anyone,' he told me, 'just remember that all the people in this world haven't had the advantages that you've had.'</p>
+                             <!-- or letter-spacing: -2px -->
+                              <p style="font-size: 50px;
+                                           word-spacing: 50px;
+                                "
+                              >world spacing </p>
+
+                              <p    style="white-space: nowrap;
+                              "
+                              >
+                                This is some text that will not wrap.
+    This is some text that will not wrap.
+    This is some text that will not wrap.
+    This is some text that will not wrap.
+    This is some text that will not wrap.
+    This is some text that will not wrap.
+    This is some text that will not wrap.
+    This is some text that will not wrap.
+    This is some text that will not wrap.
+                              </p>
+
+
+                              <h1 style="text-shadow: 1px 1px 2px red, 0 0 45px blue, 0 0 20px darkblue ;
+                                        font-family: Lucida Handwriting;
+                              ">Text With Shadow </h1>
+
+                                <p style="font-weight: 900;
+                                            font-variant: small-caps;
+                                                font-size: 1.800em;
+                                
+                                ">text caracther english moment</p>
+                                
+                                <h1 style=" font-size: vw 20 ">Tela do window HD20</h1>
+
+
+                                        <!--EFFECT FONT-->
+                                    <p class="font-effect-fire" style="font-family: Audiowide,Sofia,Trirong;">fire text</p>
+
+                              <p style="font: italic small-caps bold 12px/30px Georgia, serif;
+                              ">Norway has a total area of 385,252 square kilometers and a population of 5,438,657 (December 2020). Norway is bordered by Sweden, Finland and Russia to the north-east, and the Skagerrak to the south, with Denmark on the other side.</p>
+            <!--
+                font-style
+                font-variant
+                font-weight
+                font-size/line-height
+                font-family-->
+
+
+
+                              <p id="valorx"></p>
+
+
+                              <button type="button" onclick="document.getElementById('tempo').innerHTML = Date()" >time</button>
+
+                                <p id="tempo"></p>
+<!---JAVASCRIPT-->
+
+
+
+                                <p id="SIEM">TEXT SIZE JVS</p>
+
+                              <p id="hive"> Hide TEXT Jvs </p>
+
+                                <p id="munber"></p>
+
+                                <p id="charc">ewseuheursege</p>
+                                <!-- OU -->
+                                 <p id="DESCAR">DES TESTAR</p>
+
+
+                              <p id="math"></p>
+
+                              <p id="daw"></p>
+
+                                <h2 id="vao"></h2>
+
+                                <h3 id="vr"></h3>
+
+                              <p id="_aud"></p>
+
+                              <p id="_ty"></p>
+
+                              <p id="_por_"></p>
+
+                               <p id="_Cl"></p>
+
+                               <p id="been"></p>
+
+                               <p id="mj"></p>
+
+                               <p id="hue"></p>
+
+                               <p id="hj"></p>
+
+                              <p id="ge"></p>
+
+                              <p id="fun"></p>
+
+                              <p id="terq"></p>
+
+                              <p id="tam"></p>
+
+                              <p id="kj"></p>
+
+                              <p id="try"></p>
+
+                                <p id="mack"></p>
+
+                                <p id="dev"></p>
+
+                                <p id="nfg"></p>
+
+                               <a href="https://www.youtube.com/watch?v=Ptbk2af68e8&list=PLHz_AreHm4dlsK3Nr9GVvXCbpQyHQl1o1&index=4" class="phoner" target="_blank"> <p id="ding"></p></a>
+
+                                <dev id="amo"></dev>
+
+                              <p id="mjk"></p>
+
+                                <p id="hacker"></p>
+
+                              <p id="JP"></p>
+
+                              <p id="ly"></p>
+
+
+<p id="hg"></p>
+
+                              <button onclick="this.innerHTML = Date()">TIME</button>
+
+
+                              <!--
+                              Event	Description
+onchange--	An HTML element has been changed
+onclick--	The user clicks an HTML element
+onmouseover--	The user moves the mouse over an HTML element
+onmouseout--	The user moves the mouse away from an HTML element
+onkeydown--	The user pushes a keyboard key
+onload--	The browser has finished loading the page
+                              -->
+
+                              <p id="IDMA"></p>
+
+                              <p id="takeview">despanw</p>
+                              <button type="button" onclick="btch()">1</button>
+                              <button type="button" onclick="active()">2</button>
+                               
+                              <p id="who"></p>
+                              <button type="button" onclick="getElementById('who').innerHTML = mode.part() ">22</button>
+                            <button type="button" onclick="mode.deri()">32</button>                              
+                              
+                <!--
+                            onchange	An HTML element has been changed
+onclick	The user clicks an HTML element
+onmouseover	The user moves the mouse over an HTML element
+onmouseout	The user moves the mouse away from an HTML element
+onkeydown	The user pushes a keyboard key
+onload	The browser has finished loading the page
+                            -->              
+
+                              <p></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                              
+                              <script src="scriptscodes.js" > </script>
+
+        </body>
+</html>
